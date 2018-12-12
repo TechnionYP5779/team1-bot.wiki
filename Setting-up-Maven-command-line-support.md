@@ -12,8 +12,10 @@ Please follow the guide by the word and try not to make any unnecessary changes 
 
 ## Detailed instructions:
 ### Step 1: Download maven and save it somewhere.
-Download the maven executable zip from the following link: [Insert maven download link]
-[Insert download page pic]
+Download the maven executable zip from the following link: [https://maven.apache.org/download.cgi](https://maven.apache.org/download.cgi)
+
+![cake](https://user-images.githubusercontent.com/44427296/49905358-0c414400-fe76-11e8-9e70-43170325126f.png)
+
 Extract the downloaded zip somewhere on your computer (e.g. C:\Program Files\apache-maven-3.6.0).
 
 ### Step 2: Add the path to maven's bin to the PATH environment variable
