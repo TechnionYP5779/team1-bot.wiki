@@ -1,0 +1,74 @@
+# Setting up your computer for local testing of the azure function
+
+## Before you start
+As discussed in the meeting i am writing this guide inorder to explain how to test your azure function intent handler locally. First, if you didnt set up eclipse integration with azure, it is neacesery to do that before continuing with this guide, please refer to the following link for more info about setting up azure with eclipse: [Insert setup guide link].
+This guide assumes these assumptions:
+* You have JDK 1.8 installed
+* You are using eclipse
+* Your eclipse is using Java 8
+* You completed the guide mentioned above
+
+## Rough steps
+* Create a JAVA_HOME environment variable (skip this if its already created)
+* Set the JAVA_HOME environment variable to contain the path to the jdk 1.8 directory.
+* Check that JAVA_HOME was set correctly.
+* Install Postman.
+* Run the "package" maven goal
+* Run your code locally.
+* Create a request for the local test.
+* Send the request and see the results.
+* Optional: Setup maven command line support [Insert other guide link]
+ As experienced by me, running the application locally ,using maven on the command line makes troubleshooting easier.
+
+
+## Detailed instructions:
+### Step 1: Create a JAVA_HOME environment variable
+first access your computer's environment variables panel by searching "environment" on the windows search function:
+1
+Next click "environment variables":
+2
+If at this point you already see a variable named JAVA_HOME and its set to the jdk directory, skip to Step 3.
+Now this window should open, click on "new":
+3
+### Step 2: Set the JAVA_HOME environment variable to contain the path to the jdk 1.8 directory
+For the name fill out "JAVA_HOME", and for the value enter the path to you jdk directory:
+5
+And Click "accept".
+Your environment variables list should now contain an entry named JAVA_HOME:
+6
+
+### Step 3: Check that JAVA_HOME was set correctly
+You do this by running the following command from your command line:
+java -version
+The output should be this:
+7
+
+### Step 4: Install Postman
+Download the Postman installer from: [Insert Postman link]
+Once the download is done install Postman.
+
+### Step 5: Run the "package" maven goal
+Run the following maven goal in eclipse (like in the initial guide) or in the command line (if you have setup maven on the command line):
+package
+Wait for it to finish.
+
+### Step 6: Run your code locally.
+Running the code locally should be done using the following maven goal:
+azure-functions:run
+Wait some time until you see the local url:
+
+### Step 7: Create a request for the local test using postman.
+First we need to generate the json that will be recived by the local function.
+The easiest way to do that is go to Dialogflow, generate an intent for the function you want to test and set it to be handeled by a webhook.
+once that is done run the intent and wait for it to time out or fail.
+Now access the diagnostic info and copy the json from the "Fulfilment body" segment:
+
+Now you just have to generate the request using Postman. Start Postman and close this screen:
+
+Set you new request to be a POST request and enter the url of the local function as the destination:
+
+Set the Header section as shown here:
+
+
+
+
