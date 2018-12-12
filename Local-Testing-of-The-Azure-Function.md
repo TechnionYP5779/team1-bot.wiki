@@ -24,7 +24,7 @@ This guide assumes these assumptions:
 ## Detailed instructions:
 ### Step 1: Create a JAVA_HOME environment variable
 first access your computer's environment variables panel by searching "environment" on the windows search function:
-1
+
 Next click "environment variables":
 2
 If at this point you already see a variable named JAVA_HOME and its set to the jdk directory, skip to Step 3.
@@ -69,6 +69,19 @@ Set you new request to be a POST request and enter the url of the local function
 
 Set the Header section as shown here:
 
+Lastly, set the body as the JSON you extracted from DialogFlow:
 
+And click "Send".
+
+AND YOU ARE DONE!
+You should be able to see the response if you scroll down in the Postman window.
+Also be sure to watch the logs of your local function for any exceptions or errors.
+
+## Troubleshooting:
+### Running java -version didnt return the desired output:
+This is most probably a result of not setting up the JAVA_HOME environment variable correctly.
+Check again that its set to the root of the jdk 1.8 directory.
+
+If you have any other problems please consult Itamar for further help.
 
 
