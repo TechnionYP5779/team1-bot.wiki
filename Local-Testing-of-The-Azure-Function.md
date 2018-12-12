@@ -24,24 +24,24 @@ This guide assumes these assumptions:
 ## Detailed instructions:
 ### Step 1: Create a JAVA_HOME environment variable
 first access your computer's environment variables panel by searching "environment" on the windows search function:
-
+[Insert pic1 here]
 Next click "environment variables":
-2
+[Insert pic2 here]
 If at this point you already see a variable named JAVA_HOME and its set to the jdk directory, skip to Step 3.
 Now this window should open, click on "new":
-3
+[Insert pic3 here]
 ### Step 2: Set the JAVA_HOME environment variable to contain the path to the jdk 1.8 directory
 For the name fill out "JAVA_HOME", and for the value enter the path to you jdk directory:
-5
+[Insert pic5 here]
 And Click "accept".
 Your environment variables list should now contain an entry named JAVA_HOME:
-6
+[Insert pic6 here]
 
 ### Step 3: Check that JAVA_HOME was set correctly
 You do this by running the following command from your command line:
 java -version
 The output should be this:
-7
+[Insert pic7 here]
 
 ### Step 4: Install Postman
 Download the Postman installer from: [Insert Postman link]
@@ -55,22 +55,23 @@ Wait for it to finish.
 ### Step 6: Run your code locally.
 Running the code locally should be done using the following maven goal:
 azure-functions:run
-Wait some time until you see the local url:
+Wait some time until you see the local url (e.g. http://localhost:7071/api/CoolFunc) 
+
 
 ### Step 7: Create a request for the local test using postman.
 First we need to generate the json that will be recived by the local function.
 The easiest way to do that is go to Dialogflow, generate an intent for the function you want to test and set it to be handeled by a webhook.
 once that is done run the intent and wait for it to time out or fail.
-Now access the diagnostic info and copy the json from the "Fulfilment body" segment:
-
+Now access the diagnostic info and copy the json from the "Fulfilment Request" segment:
+[Insert pic4 here]
 Now you just have to generate the request using Postman. Start Postman and close this screen:
-
+[Insert pic8 here]
 Set you new request to be a POST request and enter the url of the local function as the destination:
-
+[Insert pic9 here]
 Set the Header section as shown here:
-
+[Insert pic10 here]
 Lastly, set the body as the JSON you extracted from DialogFlow:
-
+[Insert pic11 here]
 And click "Send".
 
 AND YOU ARE DONE!
