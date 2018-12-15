@@ -3,6 +3,7 @@ In the [link](https://developers.google.com/calendar/quickstart/java) you can fi
 First, the following requirements match the insturctions & orders [here](https://github.com/TechnionYP5779/team1-bot/wiki/Java-Quickstart-with-Google-Tasks)
 
 then, the default build.gradle should contain:
+
 `apply plugin: 'java'`
 `apply plugin: 'application'`
 
