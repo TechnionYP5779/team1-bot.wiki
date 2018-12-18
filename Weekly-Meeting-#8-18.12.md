@@ -10,3 +10,4 @@ Next week:
 ---------------------------------------------------
 Features:
 - [ ] Finish the degree helper
+- [ ] Recommend courses
