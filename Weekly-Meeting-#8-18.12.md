@@ -8,4 +8,5 @@ Next week:
 5. complete video integration
 6. intent that run the rules upon user invocation
 ---------------------------------------------------
-Finish the degree helper
+Features:
+- [ ] Finish the degree helper
