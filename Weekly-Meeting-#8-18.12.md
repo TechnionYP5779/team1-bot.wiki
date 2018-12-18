@@ -7,3 +7,5 @@ Next week:
 4. Connect the tasks and calendar to the bot
 5. complete video integration
 6. intent that run the rules upon user invocation
+---------------------------------------------------
+Finish the degree helper
