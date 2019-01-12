@@ -8,7 +8,7 @@
     * [Extracting Information][Data Bases]
 * Meetings
     * [December 12th Meeting][Meeting_1212]
-    * [December 18th Meeting][Meeting_1218]
+    * [December 18th Meeting][Meeting_1812]
 * Sprints
     * [Testing Sprint][Sprint_Testing]
     * [December 12th Sprint][Sprint_1212]
