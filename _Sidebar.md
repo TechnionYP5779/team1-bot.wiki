@@ -11,6 +11,7 @@
 * [Implementation Ideas][Data Bases]
 * Useful Links
     * [Azure Local Testing][Azure_Local_Testing]
+    * [Implementing Github issues in Eclipse][Eclipse_Github]
     * [Maven Command line Support][Maven_CL_Support]
 * Meetings
     * [December 12th Meeting][Meeting_1212]
@@ -35,3 +36,4 @@
 [Azure_Local_Testing]:https://github.com/TechnionYP5779/team1-bot/wiki/Local-Testing-of-The-Azure-Function
 [Maven_CL_Support]:https://github.com/TechnionYP5779/team1-bot/wiki/Setting-up-Maven-command-line-support
 [Client]:https://github.com/TechnionYP5779/team1-bot/wiki/Our-Client
+[Eclipse_Github]:https://github.com/TechnionYP5779/team1-bot/wiki/Implementing-Github-issues-in-Eclipse
