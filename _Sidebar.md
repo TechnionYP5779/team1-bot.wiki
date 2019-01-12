@@ -2,6 +2,7 @@
 * [Home][home] 
 * [Rules and Guidelines][Rules_Guidelines]
 * [About the TechnoBot][TechnoBot]
+* [Our Client][Client]
 * Technologies
     * [Platform Comparison][PlatformComparison]
     * [Google Bot][Google_BOT]
@@ -33,3 +34,4 @@
 [Goog_Tasks_API]:https://github.com/TechnionYP5779/team1-bot/wiki/Java-Quickstart-with-Google-Tasks
 [Azure_Local_Testing]:https://github.com/TechnionYP5779/team1-bot/wiki/Local-Testing-of-The-Azure-Function
 [Maven_CL_Support]:https://github.com/TechnionYP5779/team1-bot/wiki/Setting-up-Maven-command-line-support
+[Client]:https://github.com/TechnionYP5779/team1-bot/wiki/Our-Client
