@@ -14,6 +14,7 @@
     * [Implementing Github issues in Eclipse][Eclipse_Github]
     * [Maven Command line Support][Maven_CL_Support]
 * Meetings
+    * [November 22nd Meeting][Meeting_2211]
     * [December 12th Meeting][Meeting_1212]
     * [December 18th Meeting][Meeting_1812]
 * Sprints
@@ -29,6 +30,7 @@
 [Rules_Guidelines]:https://github.com/TechnionYP5779/team1-bot/wiki/Project-Rules-and-Guidelines
 [Sprint_Testing]:https://github.com/TechnionYP5779/team1-bot/wiki/Bot-Test-Sprint
 [Sprint_1212]:https://github.com/TechnionYP5779/team1-bot/wiki/Sprint-12.12
+[Meeting_2211]:https://github.com/TechnionYP5779/team1-bot/wiki/Weekly-Meeting-%235-22.11
 [Meeting_1212]:https://github.com/TechnionYP5779/team1-bot/wiki/Weekly-Meeting-%237-12.12
 [Meeting_1812]:https://github.com/TechnionYP5779/team1-bot/wiki/Weekly-Meeting-%238-18.12
 [Goog_Cal_API]:https://github.com/TechnionYP5779/team1-bot/wiki/Java-quickstart-with-Google-Calendar-API
