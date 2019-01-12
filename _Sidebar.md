@@ -14,9 +14,9 @@
     * [Implementing Github issues in Eclipse][Eclipse_Github]
     * [Maven Command line Support][Maven_CL_Support]
 * Meetings
-    * [November 22nd Meeting][Meeting_2211]
-    * [December 12th Meeting][Meeting_1212]
-    * [December 18th Meeting][Meeting_1812]
+    * [November 22nd - Week 5][Meeting_2211]
+    * [December 12th - Week 7][Meeting_1212]
+    * [December 18th - Week 8][Meeting_1812]
 * Sprints
     * [Testing Sprint][Sprint_Testing]
     * [December 12th Sprint][Sprint_1212]
