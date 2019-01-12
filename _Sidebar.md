@@ -6,6 +6,10 @@
         * [Platform Comparison][PlatformComparison]
         * [Google Bot][Google_BOT]
     * [Extracting Information][Data Bases]
+* Sprints
+    * [Testing Sprint][Sprint_Testing]
+    * [December 12 Sprint][Sprint_1212]
+
 
 [home]: https://github.com/TechnionYP5779/team1-bot/wiki
 [TechnoBot]: https://github.com/TechnionYP5779/team1-bot/wiki/TechnoBot
@@ -13,3 +17,5 @@
 [Google_BOT]:https://github.com/TechnionYP5779/team1-bot/wiki/Google-Asisstant-Bots
 [PlatformComparison]:https://github.com/TechnionYP5779/team1-bot/wiki/Comparison-between-Bot-APIs
 [Rules_Guidelines]:https://github.com/TechnionYP5779/team1-bot/wiki/Project-Rules-and-Guidelines
+[Sprint_Testing]:https://github.com/TechnionYP5779/team1-bot/wiki/Bot-Test-Sprint
+[Sprint_1212]:https://github.com/TechnionYP5779/team1-bot/wiki/Sprint-12.12
