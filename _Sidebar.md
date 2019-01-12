@@ -1,13 +1,16 @@
 # Yearly Project: Team 1 - BOT
 * [Home][home] 
 * [Rules and Guidelines][Rules_Guidelines]
-* [TechnoBot]
+* [About the TechnoBot][TechnoBot]
 * Technologies
     * [Platform Comparison][PlatformComparison]
     * [Google Bot][Google_BOT]
     * [Google Calendar API][Goog_Cal_API]
     * [Google Tasks API][Goog_Tasks_API]
-* [Extracting Information][Data Bases]
+* [Implementation Ideas][Data Bases]
+* Useful Links
+    * [Azure Local Testing][Azure_Local_Testing]
+    * [Maven Command line Support][Maven_CL_Support]
 * Meetings
     * [December 12th Meeting][Meeting_1212]
     * [December 18th Meeting][Meeting_1812]
@@ -28,3 +31,5 @@
 [Meeting_1812]:https://github.com/TechnionYP5779/team1-bot/wiki/Weekly-Meeting-%238-18.12
 [Goog_Cal_API]:https://github.com/TechnionYP5779/team1-bot/wiki/Java-quickstart-with-Google-Calendar-API
 [Goog_Tasks_API]:https://github.com/TechnionYP5779/team1-bot/wiki/Java-Quickstart-with-Google-Tasks
+[Azure_Local_Testing]:https://github.com/TechnionYP5779/team1-bot/wiki/Local-Testing-of-The-Azure-Function
+[Maven_CL_Support]:https://github.com/TechnionYP5779/team1-bot/wiki/Setting-up-Maven-command-line-support
