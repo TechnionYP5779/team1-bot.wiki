@@ -18,4 +18,4 @@
 [Telegram_BOT]:https://github.com/TechnionYP5779/team1/wiki/Telegram-Bot
 [Azure_BOT]:https://github.com/TechnionYP5779/team1/wiki/Azure-Bot
 [PlatformComparison]:https://github.com/TechnionYP5779/team1/wiki/Comparison-between-Bot-APIs
-[Rules_Guidelines]:https://github.com/TechnionYP5779/team1/wiki/Project-Rules-and-Guidelines
+[Rules_Guidelines]:https://github.com/TechnionYP5779/team1-bot/wiki/Project-Rules-and-Guidelines
