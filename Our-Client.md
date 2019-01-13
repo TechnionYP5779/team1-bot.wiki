@@ -7,7 +7,7 @@ We met with him to show our progress so far with the TechnoBot.
 # Feature List
 
 He liked it very much and drafted this feature list:
-* Finding all the courses thought by a single lecturer and on which semesters (can be expanded to TA as well).
+* Finding all the courses taught by a single lecturer and on which semesters (can be expanded to TA as well).
 * Finding courses by their test's average
 * Finding courses based on whether they have a final test
 * Finding courses with exams on a specific date
