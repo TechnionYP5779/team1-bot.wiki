@@ -9,6 +9,9 @@ Welcome to the team1 TechnoBot wiki!
 * **Itamar Ordani** (itamaror)
 * **Yarin Shlafir** (yarinsh)
 
+# Our Project - Video:
+[Technion Bot Video](https://www.youtube.com/watch?v=PbtiMdSUEdk&feature=youtu.be)
+
 # Some code for inspiration:
 `while(!success)
     try.harder();`
