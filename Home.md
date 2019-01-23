@@ -10,7 +10,7 @@ Welcome to the team1 TechnoBot wiki!
 * **Yarin Shlafir** (yarinsh)
 
 # About Our Project:
-* [Technin Bot Presentation](https://drive.google.com/file/d/1vi362guqAB9K4NjHfeLsq7YM9fp3tPjD/view?usp=sharing)
+* [Technion Bot Presentation](https://drive.google.com/file/d/1vi362guqAB9K4NjHfeLsq7YM9fp3tPjD/view?usp=sharing)
 * [Technion Bot Video](https://www.youtube.com/watch?v=PbtiMdSUEdk&feature=youtu.be)
 
 # Some code for inspiration:
